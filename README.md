@@ -4,7 +4,7 @@ Production-grade relational schema implementing the core e-commerce transaction 
 
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-DDL-4169E1?logo=postgresql&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-Database-003B57?logo=sqlite&logoColor=white)
-![Polars](https://img.shields.io/badge/Polars-DataFrame-CD792C)
+![Polars](https://img.shields.io/badge/Polars-DataFrame-CD792C?logo=polars&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3.x-3776AB?logo=python&logoColor=white)
 ![Pytest](https://img.shields.io/badge/Pytest-Tested-0A9EDC?logo=pytest&logoColor=white)
 
@@ -12,7 +12,7 @@ Production-grade relational schema implementing the core e-commerce transaction 
 
 ## Overview
 
-This project implements a production-oriented relational database for a simplified e-commerce platform. It combines normalized schema design, defensive integrity constraints, analytical processing with Polars, and automated schema validation to demonstrate practical database engineering and analytics workflows.
+This project implements a production-grade relational database schema for a simplified e-commerce platform. It combines normalized schema design, defensive integrity constraints, analytical processing with Polars, and automated schema validation to demonstrate practical database engineering and analytics workflows.
 
 ---
 
@@ -196,9 +196,9 @@ quantity × unit_price × (1 − discount)
 ### Clone the Repository
 
 ```bash
-git clone https://github.com/Ali-datasmith/<repository-name>.git
+git clone https://github.com/Ali-datasmith/ecommerce-core-sql-pipeline.git
 
-cd <repository-name>
+cd ecommerce-core-sql-pipeline
 ```
 
 ### Create a Virtual Environment
