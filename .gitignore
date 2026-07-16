@@ -1,0 +1,13 @@
+# Databases and local states
+*.db
+*.db-journal
+
+# Python caching
+__pycache__/
+*.pyc
+
+# Pytest and IDE environments
+.pytest_cache/
+.venv/
+.env
+.ipynb_checkpoints/
