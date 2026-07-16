@@ -1,4 +1,3 @@
-````markdown
 # E-Commerce Relational Database & Analytics Pipeline
 
 Production-grade relational schema implementing the core e-commerce transaction lifecycle with defensive integrity constraints, analytical processing in Polars, and automated schema validation using Pytest.
@@ -289,4 +288,3 @@ test_schema.py::test_foreign_key_on_delete_restrict .. PASSED
 **Ali-datasmith**
 
 GitHub: https://github.com/Ali-datasmith
-````
