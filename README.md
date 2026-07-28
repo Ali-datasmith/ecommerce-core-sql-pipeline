@@ -1,3 +1,6 @@
+<img width="1024" height="572" alt="image" src="https://github.com/user-attachments/assets/77c737d5-b57a-47e8-91eb-17c674d1fe6a" />
+
+
 # E-Commerce Relational Database & Analytics Pipeline
 
 Production-grade relational schema implementing the core e-commerce transaction lifecycle with defensive integrity constraints, analytical processing in Polars, and automated schema validation using Pytest.
